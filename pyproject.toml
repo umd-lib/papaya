@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "papaya-iiif"
-version = "1.2.1"
+version = "1.2.2"
 description = "IIIF Presentation API implementation"
 authors = [
     { name='University of Maryland Libraries', email='lib-ssdr@umd.edu' },
