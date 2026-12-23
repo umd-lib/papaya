@@ -1,4 +1,4 @@
-FROM python:3.14.9
+FROM python:3.14.11
 
 EXPOSE 5000
 
